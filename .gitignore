@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Runtime logs
+logs/
+*.log
+
+# Runtime state (reconstructed on startup)
+.checkpoints/
+.knowledge/
+
+# Generated test artifacts
+chaos-report-*.json
+recovery-report-*.json
+test-report-*.json
+full-suite-report-*.json
+
+# Environment
+.env
+
+# OS
+.DS_Store

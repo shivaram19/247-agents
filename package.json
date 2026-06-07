@@ -1,0 +1,31 @@
+{
+  "name": "247-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop ecosystem.config.js",
+    "restart": "pm2 restart ecosystem.config.js",
+    "logs": "pm2 logs",
+    "monit": "pm2 monit",
+    "test:agents": "node test/uptime-test.js",
+    "test:agents:long": "TEST_DURATION_MS=300000 node test/uptime-test.js",
+    "test:uptime": "node test/uptime-test.js",
+    "test:chaos": "node test/chaos-test.js",
+    "test:recovery": "node test/recovery-test.js",
+    "test:full": "node test/full-suite.js",
+    "delete": "pm2 delete ecosystem.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "openai": "^6.42.0",
+    "pino": "^10.3.1",
+    "pm2": "^7.0.1",
+    "tail": "^2.2.6",
+    "ws": "^8.21.0"
+  }
+}
